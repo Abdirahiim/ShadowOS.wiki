@@ -1,3 +1,3 @@
-Welcome to the Shadow OS project wiki! 👋🏾
+# Welcome to the Shadow OS project wiki! 👋🏾
 
 Here you'll the documentation when it's available.
