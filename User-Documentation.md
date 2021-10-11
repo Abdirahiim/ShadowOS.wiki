@@ -1,4 +1,4 @@
-Welcome to the User documentation of ShadowOS 👋🏾
+# Welcome to the User documentation of ShadowOS 👋🏾
 
 Here you'll find:
 
