@@ -188,4 +188,4 @@ The Virtual File System won't work so go to "C:\Users\username\Documents\Virtual
 
 Now you can select Aura (Other) and click on "Play Virtual Machine".
 
-__ This section was taken from the [Aura project](https://github.com/aura-systems/Aura-Operating-System)
+__This section was taken from the [Aura project](https://github.com/aura-systems/Aura-Operating-System)__
