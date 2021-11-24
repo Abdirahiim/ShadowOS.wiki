@@ -144,28 +144,33 @@ These are the error codes that are related to the file system.
 
 200: When something goes wrong with the Dir command.
 
-201: When something goes wrong while creating a new file
+201: When something goes wrong while creating a new file.
 
-203: When something goes wrong while deleting a file
+203: When something goes wrong while deleting a file.
 
-204: When something goes wrong while deleting a directory
+204: When something goes wrong while deleting a directory.
 
-205: When something goes wrong with the CD command
+205: When something goes wrong with the CD command.
 
-206: When something goes wrong while reading a file
+206: When something goes wrong while reading a file.
 
-207: When something goes wrong while creating a directory
+207: When something goes wrong while creating a directory.
 
 ### System codes
 
 These are the error codes related to the System commands.
 
-300: When something goes wrong with the shutdown process
+300: When something goes wrong with the shutdown process.
 
-301: When something goes wrong with the reboot process
+301: When something goes wrong with the reboot process.
 
-302: When something goes wrong while fetching the system information
+302: When something goes wrong while fetching the system information.
 
-303: When something wrong while fetching the disk information
+303: When something wrong while fetching the disk information.
 
-304: When something goes wrong while fetching the logs
+304: When something goes wrong while fetching the logs.
+
+Terminal codes:
+
+500: When something goes wrong with the clear command.
+501: When something goes with the help command.
