@@ -8,6 +8,8 @@ Here you'll find:
 * And how to install and try out ShadowOS
 
 
+***
+
 Shadow OS is a command-line OS, which means every feature is only accessible through the terminal. Here are the different commands and their corresponding explanation.
 
 ![commands](https://github.com/Abdirahiim/ShadowOS/blob/master/screenshot2.png)
