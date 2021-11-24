@@ -174,3 +174,18 @@ These are the error codes related to the System commands.
 
 500: When something goes wrong with the clear command.
 501: When something goes with the help command.
+
+
+***
+## Installing ShadowOS
+Download VMWare, install and run it.
+
+Now click on "Create a new virtual machine", select ShadowOS' latest released ISO file downloaded from [this page](https://github.com/Abdirahiim/ShadowOS/releases) and click the "Next" button.
+
+Now click on "Other" for "Guest operating system" and "Other" for version, click "Next" again, select "Store virtual disk as a single file" and select "Finish".
+
+The Virtual File System won't work so go to "C:\Users\username\Documents\Virtual Machines\Other" and replace the "Other.vmdk" with [this file](https://github.com/aura-systems/Cosmos/blob/master/build/VMWare/Workstation/Filesystem.vmdk).
+
+Now you can select Aura (Other) and click on "Play Virtual Machine".
+
+__ This section was taken from the [Aura project](https://github.com/aura-systems/Aura-Operating-System)
