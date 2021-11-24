@@ -170,7 +170,7 @@ These are the error codes related to the System commands.
 
 304: When something goes wrong while fetching the logs.
 
-Terminal codes:
+###Terminal codes:
 
 500: When something goes wrong with the clear command.
 501: When something goes with the help command.
