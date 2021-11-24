@@ -1,6 +1,6 @@
 # Welcome to the Shadow OS project wiki! 👋🏾
 
-The documentation is divided into.
+The documentation is divided into:
 
 * [The User documentation](https://github.com/Abdirahiim/ShadowOS/wiki/User-Documentation)
 * The developer documentation (still in progress)
